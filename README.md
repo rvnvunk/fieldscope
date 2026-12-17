@@ -2,7 +2,7 @@
 
 **FieldScope** is a web service for science and engineering students. Pick a field and see its **competitions**, **recent research trends** and **current issues** in one place, with a source link on every card.
 
-**Live site:** DEPLOY_URL
+**Live site:** https://fieldscope-steel.vercel.app
 
 Data Literacy Foundations, 2026 Fall, Assignment 4
 
@@ -73,7 +73,7 @@ Then open http://localhost:8000 in your browser.
 
 Deployed on Vercel from this GitHub repository (Framework preset: Other, no build command, root directory `./`). Every push to `main` redeploys the site.
 
-Live URL: DEPLOY_URL
+Live URL: https://fieldscope-steel.vercel.app
 
 ## Notes
 
