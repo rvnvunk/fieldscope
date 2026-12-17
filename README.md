@@ -26,7 +26,7 @@ Other details:
 - **D-day badges** on competitions, sorted by the closest date. Red: 7 days or less, yellow: 30 days or less, green: more than 30 days. `TBA` when the date is not announced, `Closed` when it has passed.
 - **Bookmarks** stay after refresh. The menu shows how many cards are saved.
 - **Remembers** the last field and tab. The URL also keeps them, for example `explore.html?field=energy&tab=research`, so a view can be shared.
-- **59 items** collected by web search, each with a source link.
+- **60 items** collected by web search, each with a source link.
 - Works on desktop and mobile.
 
 ## Tech stack
@@ -46,7 +46,7 @@ fieldscope/
 ├── css/
 │   └── style.css    All styles
 └── js/
-    ├── data.js      Fields, categories and all 59 items
+    ├── data.js      Fields, categories and all 60 items
     ├── common.js    Storage, bookmarks, D-day, card builder, toast, menu
     ├── home.js      Home page field cards
     ├── explore.js   Filter, tabs, search, URL state

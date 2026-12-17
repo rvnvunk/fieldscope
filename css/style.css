@@ -37,7 +37,7 @@ a { color: var(--main); }
 .nav-links a { display: block; padding: 8px 14px; border-radius: 999px; text-decoration: none; color: var(--muted); font-weight: 600; font-size: 0.94rem; }
 .nav-links a:hover { background: var(--main-soft); color: var(--main-dark); }
 .nav-links a.active { background: var(--main); color: #fff; }
-.badge-count { display: none; min-width: 20px; padding: 0 6px; margin-left: 4px; border-radius: 999px; background: var(--red); color: #fff; font-size: 0.75rem; text-align: center; line-height: 20px; }
+.badge-count { display: none; min-width: 20px; padding: 0 6px; margin-left: 4px; border-radius: 999px; background: var(--main); color: #fff; font-size: 0.75rem; text-align: center; line-height: 20px; }
 .menu-btn { display: none; background: none; border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; font-size: 1.1rem; cursor: pointer; }
 
 main { padding: 36px 0 64px; }
