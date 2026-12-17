@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | FieldScope</title>
+  <meta name="description" content="FieldScope: pick a field and see its competitions, research trends and issues in one place.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔭</text></svg>">
+</head>
+<body>
+  <header class="navbar">
+    <nav class="container" aria-label="Main">
+      <a href="index.html" class="logo"><span class="logo-mark">🔭</span>FieldScope</a>
+      <button class="menu-btn" aria-label="Open menu" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="explore.html">Explore</a></li>
+        <li><a href="saved.html">Saved <span class="badge-count" id="saved-count"></span></a></li>
+        <li><a href="about.html" class="active" aria-current="page">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="page-head">
+        <h1>About FieldScope</h1>
+        <p>A small service for science and engineering students who want to find competitions and understand where a field is going.</p>
+      </div>
+      <div class="about-grid">
+        <div class="card">
+          <h2>Why we made it</h2>
+          <p class="muted">Competition pages, research news and industry issues are spread over many sites. Students often miss deadlines or do not know where to start. FieldScope puts one field's competitions, trends and issues in one place.</p>
+        </div>
+        <div class="card">
+          <h2>How content was collected</h2>
+          <ul class="muted">
+            <li>Each item was found by web search and links to its source.</li>
+            <li>Research trends come from sources like MIT Technology Review, the Stanford AI Index, the IEA and conference sites.</li>
+            <li>Last updated: <strong id="last-updated"></strong></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h2>How D-day works</h2>
+          <ul class="muted">
+            <li>D-day is counted from today's date in your browser.</li>
+            <li>Red: 7 days or less. Yellow: within 30 days. Green: more than 30 days.</li>
+            <li>TBA means the organizer has not announced the date. Closed means the date has passed.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h2>Your data</h2>
+          <p class="muted">There is no account and no server. Saved cards and your last field are stored only in this browser (localStorage).</p>
+        </div>
+      </div>
+      <div class="notice">Dates and rules can change. Always check the official page before you apply.</div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">FieldScope · Data Literacy Foundations Assignment 4 · Always check the original source for final dates and rules.</div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+  <script>document.getElementById("last-updated").textContent = formatDate(LAST_UPDATED);</script>
+</body>
+</html>

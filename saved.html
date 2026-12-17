@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saved | FieldScope</title>
+  <meta name="description" content="FieldScope: pick a field and see its competitions, research trends and issues in one place.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔭</text></svg>">
+</head>
+<body>
+  <header class="navbar">
+    <nav class="container" aria-label="Main">
+      <a href="index.html" class="logo"><span class="logo-mark">🔭</span>FieldScope</a>
+      <button class="menu-btn" aria-label="Open menu" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="explore.html">Explore</a></li>
+        <li><a href="saved.html" class="active" aria-current="page">Saved <span class="badge-count" id="saved-count"></span></a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="page-head">
+        <h1>Saved</h1>
+        <p>Cards you starred. Competitions are sorted so the closest deadline comes first.</p>
+      </div>
+      <div class="saved-bar">
+        <span class="muted" id="saved-summary"></span>
+        <button type="button" class="btn ghost small" id="clear-all">Remove all</button>
+      </div>
+      <div id="saved-groups"></div>
+      <div class="card empty" id="saved-empty" style="display:none">
+        <p>You have not saved anything yet.</p>
+        <a href="explore.html" class="btn">Go to Explore</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">FieldScope · Data Literacy Foundations Assignment 4 · Always check the original source for final dates and rules.</div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/saved.js"></script>
+</body>
+</html>

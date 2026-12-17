@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FieldScope | Competitions, research and issues by field</title>
+  <meta name="description" content="FieldScope: pick a field and see its competitions, research trends and issues in one place.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔭</text></svg>">
+</head>
+<body>
+  <header class="navbar">
+    <nav class="container" aria-label="Main">
+      <a href="index.html" class="logo"><span class="logo-mark">🔭</span>FieldScope</a>
+      <button class="menu-btn" aria-label="Open menu" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+        <li><a href="explore.html">Explore</a></li>
+        <li><a href="saved.html">Saved <span class="badge-count" id="saved-count"></span></a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="container">
+      <section class="hero">
+        <h1>Pick a field.<br>See its <span>competitions, research and issues</span> at once.</h1>
+        <p>FieldScope collects real competitions, recent research trends and current issues for science and engineering students, with a source link on every card.</p>
+        <a href="explore.html" class="btn">Start exploring</a>
+      </section>
+
+      <section>
+        <h2 class="section-title">Choose your field</h2>
+        <div class="field-grid" id="field-grid"></div>
+        <p class="muted" style="font-size:0.88rem;margin-top:12px"><span id="total-items">0</span> items in total. Click a field to open it in Explore.</p>
+      </section>
+
+      <section class="steps">
+        <div class="card step"><div class="num">1</div><h3>Pick a field</h3><p>AI, Energy, Robotics or Bio. You only see what matters for that field.</p></div>
+        <div class="card step"><div class="num">2</div><h3>Switch tabs</h3><p>Competitions show a D-day and are sorted by the closest date. Search narrows any tab.</p></div>
+        <div class="card step"><div class="num">3</div><h3>Save what you need</h3><p>Star a card to keep it on your Saved page. It stays after you close the browser.</p></div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">FieldScope · Data Literacy Foundations Assignment 4 · Always check the original source for final dates and rules.</div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
